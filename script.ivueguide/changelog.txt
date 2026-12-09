@@ -1,0 +1,10 @@
+iVue TV Guide 21.0.0
+--------------------
+- Clarified that iVue is an Electronic Programme Guide (EPG) for Kodi.
+- Documented optional playback hand-off to compatible third-party Kodi add-ons.
+- Clarified that iVue does not provide, host or stream TV channels or media.
+- Updated add-on description, disclaimer and documentation.
+
+Earlier releases
+----------------
+Initial release 0.0.1
